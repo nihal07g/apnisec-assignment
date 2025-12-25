@@ -189,8 +189,8 @@ The following environment variables are required:
 DATABASE_URL=postgresql://...
 JWT_SECRET=your_jwt_secret
 RESEND_API_KEY=your_resend_key
-NEXT_PUBLIC_APP_URL=https://your-app.vercel.app
-NEXT_PUBLIC_API_URL=https://your-app.vercel.app/api
+NEXT_PUBLIC_APP_URL=https://v0-apnisec-assignment.vercel.app/
+
 
 ```
 
