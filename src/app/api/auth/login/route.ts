@@ -1,0 +1,6 @@
+import { AuthHandler } from "../../../../backend/handlers/AuthHandler";
+
+export async function POST(req: Request) {
+  const handler = new AuthHandler();
+  return handler.login(req);
+}
